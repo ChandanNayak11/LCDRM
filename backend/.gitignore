@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node.js
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.env.local
+
+# Sensitive files
+firebase-service-account.json
+*.pem
+*.key
+
+# Build files
+dist/
+build/
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Uploads / local temp
+tmp/
+uploads/
